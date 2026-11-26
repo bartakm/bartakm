@@ -1,4 +1,4 @@
-### Ahoj, jsem Matěj 👋
+### Matěj Barták
 
 Student SPŠEI Ostrava. Stavím AI agenty a automatizace v Pythonu: napojení modelu na data a firemní systémy, nástroje přes MCP, testy a evaly.
 
